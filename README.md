@@ -166,7 +166,7 @@ Example response from the API reference, abridged — real values depend on the 
 | `piece_count` | integer |  |
 | `availability` | string |  |
 | `price_display` | string |  |
-| `compare_at_price` | object |  |
+| `compare_at_price` | null |  |
 
 ## LEGO Search API
 
@@ -302,7 +302,7 @@ Example response from the API reference, abridged — real values depend on the 
 | `results[].product_id` | string |  |
 | `results[].piece_count` | integer |  |
 | `results[].price_display` | string |  |
-| `results[].compare_at_price` | object |  |
+| `results[].compare_at_price` | null |  |
 | `pagination` | object |  |
 | `pagination.next` | string |  |
 | `pagination.page` | integer |  |
